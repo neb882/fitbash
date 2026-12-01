@@ -2,7 +2,21 @@
 
 An outfit maker. Paste pictures of clothing items and get one generated picture of the pieces together as an outfit. It isn't tied to any store or brand, so you can try a shirt you already own against a cheap jacket you found online before buying anything.
 
+![The first screen of fitbash: a frog T-shirt, blue jeans and sneakers as three small pictures, and beside them one picture of a mannequin wearing all three](docs/screenshots/first-visit.webp)
+
 It is a static web page: everything runs in your browser, using your own account with an AI image service. There are two ways to open it.
+
+## What it looks like
+
+Add your pieces, pick a look, and the outfit appears beside them, ready to save or share:
+
+![The page with three pieces added, the Mannequin look chosen, and the finished outfit picture with its Save picture, Share and Make another buttons](docs/screenshots/outfit.webp)
+
+It works the same on a phone, in light or dark:
+
+![Three phone screens: the first screen in dark colours, the choices for a look (who wears it, build and setting), and a finished outfit](docs/screenshots/phone.webp)
+
+The clothes in these pictures are the page's own example: three generated product pictures and the outfit the page made from them. `node scripts/screenshots.mjs` retakes the screenshots after the page changes; it needs no key and spends nothing.
 
 ## Use it as a website (GitHub Pages)
 
@@ -178,6 +192,7 @@ docs/PROGRESS.json           what they are finding out and where it stands; work
 .github/workflows/test.yml   runs every test on each push
 .github/workflows/pages.yml  runs the tests, stamps the version, then publishes public/ to GitHub Pages
 scripts/stamp-version.sh     writes a fingerprint of the site's files into the page and the service worker
+scripts/screenshots.mjs      retakes the README's pictures of the page (docs/screenshots/), with a stand-in for the picture service
 ```
 
 There is no build step. The one generated file is `public/vendor/anthropic-sdk.js`, a single-file browser copy of `@anthropic-ai/sdk` that is committed so the static site can load it. After changing the SDK version in `package.json`, run `npm install && npm run vendor` to rebuild it.
