@@ -4,6 +4,29 @@ fitbash is built in a cloud session that has no graphics card. A second session 
 where the card and the local model app are. This is how the two work without the owner carrying messages
 between them. Most rules give their reason in brackets, so a rule can be dropped once its reason no longer holds.
 
+## Since 2026-12-10: one session holds both roles
+
+The owner closed the cloud session and every other session of the project, and named the session on their
+computer the orchestrator. That one session now decides, changes the code, pushes `main` and measures on the
+card. Until a second session is started again:
+
+- **What still holds:** the state lives in the repository (`docs/PROGRESS.json`, and a report in `docs/reports/`
+  for anything measured on the card, with Verified and Not verified kept apart and every picture opened); what
+  a report may not contain; "When to stop"; "The owner's limits for unattended work"; and "On the owner's
+  computer", which now binds the orchestrator, as it works there.
+- **What rests:** "Messages", "Check-ins" and the split of who may edit what. A measurement needs no written
+  order to itself, only its decision named before it starts and its report afterwards. The branch
+  `gpu-findings` stays as it is and takes nothing new.
+- **What the cloud session had and this one lacks:** `npm`, and `node` on the path. The tests run as
+  `node --test test/*.test.js` and `node --test test/browser/*.test.js` with a node binary named by its full
+  path, which is what `npm run test:all` runs. `npm run vendor` does not run here as written (it calls `npx`
+  and `node` by name), so the SDK's version stays where it is until that is sorted out.
+- **The Claude check's own path from a browser** (G10) is still the owner's to try: a key never reaches a
+  session through chat, a file or a command line.
+
+The rest of this document describes the two-session arrangement and applies again as written when a second
+session is started.
+
 ## Roles
 
 | role | runs as | does | never |

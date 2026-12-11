@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26",
-  "about": "The short state of the work between the orchestrator and the GPU worker. Read it first after any restart; docs/PIPELINE.md says how the two work. Only the orchestrator edits it. A goal is open until the worker has confirmed the outcome on real hardware, then closed; it is with_owner when three rounds did not settle it or the decision is the owner's to make.",
+  "updated": "2026-12-10",
+  "about": "The short state of the work between the orchestrator and the GPU worker. Read it first after any restart; docs/PIPELINE.md says how the two work. Only the orchestrator edits it. A goal is open until the worker has confirmed the outcome on real hardware, then closed; it is with_owner when three rounds did not settle it or the decision is the owner's to make. Since 2026-12-10 one session on the owner's computer holds both roles (the first section of docs/PIPELINE.md).",
   "goals": [
     {
       "id": "G1",
