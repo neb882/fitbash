@@ -2,6 +2,8 @@
 
 An outfit maker. Paste pictures of clothing items and get one generated picture of the pieces together as an outfit. It isn't tied to any store or brand, so you can try a shirt you already own against a cheap jacket you found online before buying anything.
 
+**Try it: <https://neb882.github.io/fitbash/>**
+
 ![The first screen of fitbash: a frog T-shirt, blue jeans and sneakers as three small pictures, and beside them one picture of a mannequin wearing all three](docs/screenshots/first-visit.webp)
 
 It is a static web page: everything runs in your browser, using your own account with an AI image service. There are two ways to open it.
